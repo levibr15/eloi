@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Vonixx Eloi Tintas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+        }
+        .product-list li {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .product-list li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        .product-list a {
+            display: block;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="container mx-auto p-6 bg-white rounded-xl shadow-lg">
+        <div class="flex flex-col items-center mb-6">
+            <img src="logo eloi.png" alt="Logo Eloi Tintas" class="mb-2 rounded-lg shadow-md">
+            <h1 class="text-4xl font-black text-center text-black mb-2">CATÁLOGO VONIXX ELOI TINTAS</h1>
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-2">Catálogo de Produtos</h2>
+        </div>
+        <p class="text-center text-gray-600 mb-6">Clique em cada produto para assistir ao vídeo no YouTube.</p>
+
+        <ul class="product-list space-y-4">
+            <!-- INSTRUÇÃO: Substitua o "#" dentro do 'href' pelo link do seu vídeo do YouTube e a URL do placeholder pela URL da imagem real do produto -->
+            <!-- PRODUTOS -->
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=gy-meRwY_L0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="alumax.jpg" alt="Imagem Alumax" class="rounded-lg shadow-md" style="width: 50px; height: auto;" >
+                    <span>ALUMAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=nx062bmfH68" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="bactran.png" alt="Imagem Bactran" class="rounded-lg shadow-md" style="width: 50px; height: auto;">
+                    <span>BACTRAN</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=-dJNELKQ40M&t=1s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="barra descontaminante.png" alt="Imagem Barra Descontaminante" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BARRA DESCONTAMINANTE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=rTolPNkUnLE" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="blend.png" alt="Imagem Blend Spray Black" class="rounded-lg shadow-md"style="width: 80px; height: auto;"" >
+                    <span>BLEND SPRAY BLACK</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=d5kkg2r_D_g" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="blend max.jpeg" alt="Imagem Blend Paste Wax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BLEND PASTE WAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=wCCWrQ5QbsM" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="blend metal.jpeg" alt="Imagem Blend Metal Polish" class="rounded-lg shadow-md"style="width: 80px; height: auto;" >
+                    <span>BLEND METAL POLISH</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/XjmxgfPrZHw" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="blend carna.jpeg" alt="Imagem Blend Ceramic & Carnaúba Spray Wax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BLEND CERAMIC & CARNAÚBA SPRAY WAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=eF1mQKZy1jg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="blend cleaner.jpeg" alt="Imagem Blend Cleaner Wax" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>BLEND CLEANER WAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=9DS9FRkWV9w" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="carnauba plus.jpeg" alt="Imagem Carnaúba Plus" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>CARNAÚBA PLUS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=oR7NewNMOho" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="hibrid max.jpeg" alt="Imagem Carnaúba Hybrid Wax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>CARNAÚBA HYBRID WAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=Fye4An0B0o0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="express ultra.jpeg" alt="Imagem Carnaúba Express Ultra" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>CARNAÚBA EXPRESS ULTRA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=QE91qRs_4Uc" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="citron.png" alt="Imagem Citron Shampoo Desengraxante" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>CITRON SHAMPOO DESENGRAXANTE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=DMydb_veLa4" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="dark vintex.jpeg" alt="Imagem Darker Vintex" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>DARKER VINTEX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/kXNrMJ8HKG0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="delet.png" alt="Imagem Delet" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>DELET</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/Op8W6ogS5_k" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="extractus.jpeg"Imagem Extractus" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>EXTRACTUS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/Zl4bsH9voEY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="focus.png" alt="Imagem Focus" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>FOCUS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=sXBKY3bJ9f8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="gladius.jpeg"Imagem Gladius" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>GLADIUS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/0vH_w5UfTpg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="glazy vonix.jpeg" alt="Imagem Glazy" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>GLAZY</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=QFIusZijb3Q" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="glizz.jpeg" alt="Imagem Glizz" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>GLIZZ</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=APcc-LsMkt8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="hidracouro.png" alt="Imagem Hidracouro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>HIDRACOURO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/a5dXklpwcgU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="higicouro.png" alt="Imagem Higicouro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>HIGICOURO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=KxMaKtcaIAo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="hydrox.jpeg" alt="Imagem Hydrox Fast" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>HYDROX FAST</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/dBex-QwDHFo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="impact.jpeg" alt="Imagem Impact" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>IMPACT</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/KGzCamI95wo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="ipermax.png" alt="Imagem Impermax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>IMPERMAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=HPNcMZUc6oY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="intense.jpeg" alt="Imagem Intense" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>INTENSE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/PfXbMqCSgAo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="izer.jpeg" alt="Imagem Izer" class="rounded-lg shadow-md"style="width: 50px; height: auto;">
+                    <span>IZER</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/LUGk24ysvEo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="makker.jpeg" alt="Imagem Makker 2.0" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>MAKKER 2.0</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=EPC2m7XGu6s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="microlav.jpeg" alt="Imagem Microlav" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>MICROLAV</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/XdVPkKn5UC0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="moto-v.png" alt="Imagem Moto-V" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>MOTO-V</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=X94qQm3pzkU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="native.jpeg" alt="Imagem Native Spray Cleaner Wax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>NATIVE SPRAY CLEANER WAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/mVdKR-tYxN4" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="native paste.jpeg" alt="Imagem Native Paste Wax Black Edition" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>NATIVE PASTE WAX BLACK EDITION</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=RVAYlILg8ck" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="opty.png" alt="Imagem Opty" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>OPTY</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/YlU0sAuTkC8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="prizm.png" alt="Imagem Prizm" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>PRIZM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/OpYFYw5VUGM" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="black.jpeg" alt="Imagem Rejuvex Black" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>REJUVEX BLACK</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/caWy_Mgqzpg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="rejuvex.jpeg" alt="Imagem Rejuvex" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>REJUVEX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/G-w1ZJS8QSM" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="removex.jpeg" alt="Imagem Removex" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>REMOVEX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/a1S8zTP7tl8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="restaurax.jpeg" alt="Imagem Restaurax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>RESTAURAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/GTFbrcFt5F0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="revelax.jpeg" alt="Imagem Revelax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>REVELAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/-ijKT7y3ahw" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="revox.png" alt="Imagem Revox" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>REVOX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/7_AVMX1RMJQ" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="sanizante.png" alt="Imagem Sanitiante Finalizador" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SANITIZANTE FINALIZADOR</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=GO5_xRlv7ks" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="shiny.jpeg" alt="Imagem Shiny" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SHINY</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/KDzzrklEKbo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="sinerge.png" alt="Imagem Sinergy Paint" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SINERGY PAINT</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=I8qiMKgMf6g" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="003.png" alt="Imagem Sinergy Wheel" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SINERGY WHEEL</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/8Cymp-sa_A8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="syntra.jpeg" alt="Imagem Sintra Fast" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SINTRA FAST</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/9ugFtmtIZR0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="limpador.jpeg" alt="Imagem Soult Fast" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SOULT FAST</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/Tmwkzp28Ib4" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="spell.jpeg" alt="Imagem Spell" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SPELL</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=ChFY2_56q-k" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="tokfinal.jpeg" alt="Imagem Tok Final" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOK FINAL</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=M6gtypsDy_Q" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="native carnauba.jpeg" alt="Imagem Native Brazilian Carnaúba Spray Wax" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>NATIVE BRAZILIAN CARNAÚBA SPRAY WAX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=zWJWrlFKr8M" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="sio2 pro.png" alt="Imagem Sio2 Pro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SIO2 PRO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/yhjcDDHWxks" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v-eco.jpeg" alt="Imagem V-Eco Fast" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-ECO FAST</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/ivyQzlVzStY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="aero.png" alt="Imagem Verniz de Motor" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VERNIZ DE MOTOR</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/HEwW5a7RW-8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="strike.png" alt="Imagem Strike" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>STRIKE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/3irCqLNNd1c" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vcut.png" alt="Imagem V-Cut Polidor Corte Premium" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-CUT POLIDOR CORTE PREMIUM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/TzOodBf9ANA" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v-eco.jpeg" alt="Imagem V-Eco Pro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-ECO PRO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=vA82m9RikKw" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v finish.png" alt="Imagem V-Finish Polidor Lustro Premium" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-FINISH POLIDOR LUSTRO PREMIUM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=lsESqhiejr0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vpaint.jpeg" alt="Imagem V-Paint" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-PAINT</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/PuWx5PsjKKI" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vplastic.jpeg" alt="Imagem V-Plastic" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-PLASTIC</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=Byl0D7-ICNI" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vpolish.png" alt="Imagem V-Polish Polidor Refino Premium" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V-POLISH POLIDOR REFINO PREMIUM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=H3NZP4d_Fto" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v10.png" alt="Imagem V10 - Corte Verniz Asiático" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V10 - CORTE VERNIZ ASIÁTICO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=m9sC7DpHRqs" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v20.jpeg" alt="Imagem V20 - Refino Verniz Asiático" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V20 - REFINO VERNIZ ASIÁTICO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=VbvBxJKOosU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v30.jpeg" alt="Imagem V30 - Lustro Verniz Asiático" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V30 - LUSTRO VERNIZ ASIÁTICO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=aXoYFLieJqg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v40.jpeg" alt="Imagem V40 - 4 em 1" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V40 - 4 EM 1</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=7RudbbV6Gbg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="v80.jpeg" alt="Imagem V80 - Selante Sintético" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>V80 - SELANTE SINTÉTICO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=4VhiqYNlHfE" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="verniz de motor.jpeg" alt="Imagem Verniz de Motor" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VERNIZ DE MOTOR</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=7iDHXX3QKsg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="verom.png" alt="Imagem Verom" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VEROM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=gnoEbE-uXTE" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="verse.jpeg" alt="Imagem Verse - Protetor de Plásticos" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VERSE - PROTETOR DE PLÁSTICOS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=WSxdDv-i92U" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vexus.jpeg" alt="Imagem Vexus" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VEXUS</span>
+                </a>
+            </li>
+            
+            <!-- ACESSÓRIOS -->
+            <h2 class="text-3xl font-bold text-center text-blue-800 mt-8 mb-2">Acessórios</h2>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=IO5yzUqWtnc" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="aplica.jpeg" alt="Imagem Aplicador Pneu" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>APLICADOR PRODUTOS P/ PNEU</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=Xq8v_hLYrQo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="encai.jpeg" alt="Imagem Aplicador Espuma com Encaixe" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>APLICADOR DE ESPUMA COM ENCAIXE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=rBQYyxeyh1E" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vidro.jpeg" alt="Imagem Aplicador Vitrificador" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>APLICADOR DE VITRIFICADOR</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=lmje1XYU3FU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="jeans.jpeg" alt="Imagem Boina Jeans Voxer" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA JEANS VOXER BRANCA CORTE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=SYLtKKw1o08&t=123s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="download.jpeg" alt="Imagem Boina Voxer Corte Leve" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER CORTE LEVE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=zB1d4tbINDM" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="ggg.jpeg" alt="Imagem Boina Voxer Corte Pesado" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER CORTE PESADO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=o9vavwI04BM" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="rota.jpeg" alt="Imagem Politriz Rotativa Voxer" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>POLITRIZ ROTATIVA VOXER 5''</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=jVJy_qxgfdU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="medio.jpeg" alt="Imagem Boina Voxer Corte Médio" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER CORTE MÉDIO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=jVJy_qxgfdU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="03.jpeg" alt="Imagem Boina Voxer Corte Pesado" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER CORTE PESADO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=jVJy_qxgfdU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="23.jpeg" alt="Imagem Boina Voxer Lã de Corte Pesado" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER LÃ DE CORTE PESADO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=jVJy_qxgfdU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="azul.jpeg" alt="Imagem Boina Voxer Lustro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER LUSTRO AZUL CLARO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=SYLtKKw1o08&t=4s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="boina.jpeg" alt="Imagem Boina Voxer Refino Laranja" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER REFINO LARANJA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=SYLtKKw1o08&t=4s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="boi.jpeg" alt="Imagem Boina Voxer Super Lustro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA VOXER SUPER LUSTRO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=UVC4fcdsI-s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="cop.jpeg" alt="Imagem Copo Dosador" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>COPO DOSADOR</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=ysa3znPHeWc" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="longa.jpeg" alt="Imagem Escova para Furo de Rodas Longa" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA PARA FURO DE RODAS LONGA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=heCauRCuGe0&t=15s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="a.jpeg" alt="Imagem Escova Microfibra Limpeza de Aros" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA MICROFIBRA LIMPEZA DE AROS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=ysa3znPHeWc" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="esxx.jpeg" alt="Imagem Escova Macia Face e Caixa de Rodas Longa" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA MACIA FACE E CAIXA DE RODAS LONGA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=PT_Z9ubFVA4" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="ij.jpeg" alt="Imagem Escova Macia Face e Caixa de Rodas Média" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA MACIA FACE E CAIXA DE RODAS MÉDIA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=A-YVlgCPJuk" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="aaaa.jpeg" alt="Imagem Escova Furo de Rodas Média" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA FURO DE RODAS MÉDIA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=aMAQf0Foj5s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="ol.jpeg" alt="Imagem Escova Furo de Rodas Pepino" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA FURO DE RODAS PEPINO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/m4WNYG7E6No" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="ee.jpeg" alt="Imagem Escova Limpeza de Pneus" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA LIMPEZA DE PNEUS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=GZLZ3RvlpHA" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="esco.jpeg alt="Imagem Escova Limpeza Tapetes e Carpetes" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA LIMPEZA TAPETES E CARPETES</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=J-cHxvNgNGk" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="pelo.jpeg" alt="Imagem Escova Silicone Remove Pelos" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESCOVA SILICONE REMOVE PELOS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/f4X4ti0kqPk" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="fibra.jpeg" alt="Imagem Esponja de Microfibra Tentáculos com Elástico" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESPONJA DE MICROFIBRA TENTÁCULOS COM ELÁSTICO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=JBD1s5J3-zI" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="esponja.jpeg" alt="Imagem Esponja Remove Insetos" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>ESPONJA REMOVE INSETOS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=heCauRCuGe0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="jogo.jpeg" alt="Imagem Jogo de Escovas Rotativas de Cerdas Macias" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>JOGO DE ESCOVAS ROTATIVAS DE CERDAS MACIAS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=2_MhnpFF7lQ" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="escova.jpeg" alt="Imagem Kit de Escovas para Detalhamento Automotivo" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT DE ESCOVAS PARA DETALHAMENTO AUTOMOTIVO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=rHTgR4RfyBs" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="kit.jpeg" alt="Imagem Kit Extensor Politriz" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT EXTENSOR POLITRIZ 3 UND</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=aLbvRSa_t9I" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="kit 3.jpeg" alt="Imagem Kit de 3 Pincéis Detalhamento" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT DE 3 PINCEIS DETALHAMENTO ULTRAMACIO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/jvfWnIwN9NY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="taco.jpeg" alt="Imagem Taco para Acabamento em Vidros" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TACO PARA ACABAMENTO EM VIDROS LONA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=vTWjvuv7u0Q" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="4.jpeg" alt="Imagem Kit de 4 Pincéis de Espuma" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT DE 4 PINCEIS DE ESPUMA DETALHAMENTO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=-lnY0KmPYzY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="02.jpeg" alt="Imagem Kit de 5 Pincéis Detalhamento Externo" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT DE 5 PINCEIS DETALHAMENTO EXTERNO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=NOCFxzCpINM" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="5.jpeg" alt="Imagem Kit de 5 Pincéis para Detalhamento Interno" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT DE 5 PINCEIS PARA DETALHAMENTO INTERNO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/VQXzdH0cgng" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="mini.jpeg" alt="Imagem Kit 50 Und Mini Stick para Limpeza" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>KIT 50 UND MINI STICK PARA LIMPEZA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=uyHlnOXdvEg" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="lamina.jpeg" alt="Imagem Lâmina de Secagem em Silicone" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>LÂMINA DE SECAGEM EM SILICONE</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=2ORsbKGP7pQ" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="dupla.jpeg" alt="Imagem Luva Microfibra Dupla Ação" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>LUVA MICROFIBRA DUPLA AÇÃO</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=dp0q3BvX6HI" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="luva.jpeg" alt="Imagem Luva de Microfibra para Interiores" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>LUVA DE MICROFIBRA PARA INTERIORES</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=0VHgurTBSeQ" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="voxer mini.jpeg" alt="Imagem Mini Politriz Flexível Voxer" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>MINI POLITRIZ FLEXÍVEL VOXER</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=_mcFMgD6xso" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="nano.jpeg" alt="Imagem Nano Politriz Portátil Voxer" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>NANO POLITRIZ PORTÁTIL VOXER</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=NNss4_J7Nto" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="poli.jpeg" alt="Imagem Politriz Roto-Orbital Voxer" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>POLITRIZ ROTO-ORBITAL VOXER 5'' 15MM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=6bLiACj944g" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="pulve.jpeg" alt="Imagem Pulverizador de Compressão Manual" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>PULVERIZADOR DE COMPRESSÃO MANUAL 2 EM 1 2L</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/Yu6Bjlwjh5c" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="pul.jpeg" alt="Imagem Pulverizador Gerador de Espuma" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>PULVERIZADOR GERADOR DE ESPUMA PUMP</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/gUn6Zvo8uOo" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="reser.jpeg" alt="Imagem Reservatório para Snow Foam" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>RESERVATÓRIO PARA SNOW FOAM VONIXX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=iuxTMi8nAn0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="sno.jpeg"Imagem Snow Foam Fast Vonixx" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SNOW FOAM FAST VONIXX</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/SMGxmw82D80" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vent.jpeg" alt="Imagem Suporte Ventilado Roto Orbital" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SUPORTE VENTILADO ROTO ORBITAL VOXER</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/shorts/XT3Rzl1mXdw" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vent.jpeg" alt="Imagem Suporte Ventilado Orbital" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SUPORTE VENTILADO ORBITAL</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=1mCn_mUCyE0" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="sup.jpeg" alt="Imagem Suporte Vonixx para Politriz" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>SUPORTE VONIXX 6" PARA POLITRIZ ROTO ORBITAL COM ROSCA M8</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=vTqAoTjEshY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="clay bar.jpeg" alt="Imagem Toalha Clay Bar" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA CLAY BAR</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=vTqAoTjEshY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="secagem.jpeg" alt="Imagem Toalha de Microfibra Ultra Secagem" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA DE MICROFIBRA ULTRA SECAGEM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=vTqAoTjEshY" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="dois lados.jpeg" alt="Imagem Toalha Microfibra 2 Lados" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA MICROFIBRA 2 LADOS</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=j34HYNl9uB8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="felpuda.jpeg" alt="Imagem Toalha Microfibra Felpuda" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA MICROFIBRA FELPUDA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=j34HYNl9uB8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="micro.jpeg" alt="Imagem Toalha Microfibra de Secagem" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA MICROFIBRA DE SECAGEM</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=j34HYNl9uB8" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="toalha.jpeg" alt="Imagem Toalha de Microfibra s/ Costura" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA DE MICROFIBRA S/ COSTURA</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=PwO-Rkzt-CU" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="micro.jpeg" alt="Imagem Toalha de Microfibra s/ Costura Cinza" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>TOALHA DE MICROFIBRA S/ COSTURA (CINZA)</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href=https://www.youtube.com/watch?v=SYLtKKw1o08&t=51s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="boina para polimento.jpeg" alt="Imagem Boina de Carpete" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>BOINA DE CARPETE P/ POLIMENTO DE VIDROS 5"</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=SYLtKKw1o08&t=51s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="vinho.jpeg" alt="Imagem Vonixx Zacs Boina Corte Vinho" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VONIXX ZACS BOINA CORTE VINHO 6"</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=SYLtKKw1o08&t=51s" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="6.jpeg" alt="Imagem Vonixx Zacs Boina Preto Lustro" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VONIXX ZACS BOINA PRETO LUSTRO 6"</span>
+                </a>
+            </li>
+            <li class="bg-blue-50 rounded-lg shadow-sm hover:bg-blue-100">
+                <a href="https://www.youtube.com/watch?v=SYLtKKw1o08" target="_blank" class="text-blue-800 font-semibold text-lg rounded-lg">
+                    <img src="larnaja6.jpeg" alt="Imagem Vonixx Zacs Boina Refino Laranja" class="rounded-lg shadow-md"style="width: 80px; height: auto;">
+                    <span>VONIXX ZACS BOINA REFINO LARANJA 6"</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        // Este script é apenas para fins de demonstração.
+        // O HTML e o CSS acima já fornecem a funcionalidade principal.
+        console.log("Página carregada com sucesso!");
+
+        const productLinks = document.querySelectorAll('.product-list a');
+        productLinks.forEach(link => {
+            link.addEventListener('click', (event) => {
+                console.log(`Você clicou no produto: ${event.target.querySelector('span').textContent}`);
+            });
+        });
+    </script>
+</body>
+</html>
